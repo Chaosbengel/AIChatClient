@@ -1,0 +1,4 @@
+# JetBrains IDE settings
+/.idea
+# Python virtual environment
+/.venv
